@@ -1,0 +1,4 @@
+﻿pair,jaccard,shared
+tfidf vs textrank,0.538,全国/内战/军队/力量/同志/和平/团结/抗战/抗日/政府/政治/政策
+tfidf vs keybert,0.034,统一战线/解放区
+textrank vs keybert,0.0,

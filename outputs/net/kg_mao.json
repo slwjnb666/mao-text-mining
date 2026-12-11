@@ -1,0 +1,1079 @@
+{
+ "directed": true,
+ "multigraph": false,
+ "graph": {},
+ "nodes": [
+  {
+   "type": "阶级群体",
+   "freq": 7,
+   "id": "工人"
+  },
+  {
+   "type": "地点",
+   "freq": 11,
+   "id": "日本"
+  },
+  {
+   "type": "阶级群体",
+   "freq": 1,
+   "id": "知识分子"
+  },
+  {
+   "type": "阶级群体",
+   "freq": 10,
+   "id": "农民"
+  },
+  {
+   "type": "人物",
+   "freq": 1,
+   "id": "陈独秀"
+  },
+  {
+   "type": "组织",
+   "freq": 1,
+   "id": "农会"
+  },
+  {
+   "type": "人物",
+   "freq": 3,
+   "id": "希特勒"
+  },
+  {
+   "type": "阶级群体",
+   "freq": 2,
+   "id": "农民阶级"
+  },
+  {
+   "type": "政策方法",
+   "freq": 2,
+   "id": "运动战"
+  },
+  {
+   "type": "组织",
+   "freq": 10,
+   "id": "共产党"
+  },
+  {
+   "type": "思想理论",
+   "freq": 3,
+   "id": "马克思列宁主义"
+  },
+  {
+   "type": "组织",
+   "freq": 5,
+   "id": "红军"
+  },
+  {
+   "type": "地点",
+   "freq": 4,
+   "id": "德国"
+  },
+  {
+   "type": "思想理论",
+   "freq": 1,
+   "id": "教条主义"
+  },
+  {
+   "type": "事件",
+   "freq": 10,
+   "id": "抗日战争"
+  },
+  {
+   "type": "阶级群体",
+   "freq": 3,
+   "id": "地主阶级"
+  },
+  {
+   "type": "组织",
+   "freq": 8,
+   "id": "国民党"
+  },
+  {
+   "type": "组织",
+   "freq": 10,
+   "id": "中国共产党"
+  },
+  {
+   "type": "阶级群体",
+   "freq": 2,
+   "id": "买办"
+  },
+  {
+   "type": "政策方法",
+   "freq": 2,
+   "id": "武装斗争"
+  },
+  {
+   "type": "事件",
+   "freq": 2,
+   "id": "土地革命战争"
+  },
+  {
+   "type": "地点",
+   "freq": 2,
+   "id": "美国"
+  },
+  {
+   "type": "政策方法",
+   "freq": 2,
+   "id": "游击战争"
+  },
+  {
+   "type": "思想理论",
+   "freq": 2,
+   "id": "投降主义"
+  },
+  {
+   "type": "地点",
+   "freq": 2,
+   "id": "解放区"
+  },
+  {
+   "type": "人物",
+   "freq": 3,
+   "id": "毛泽东"
+  },
+  {
+   "type": "思想理论",
+   "freq": 3,
+   "id": "新民主主义"
+  },
+  {
+   "type": "思想理论",
+   "freq": 2,
+   "id": "马克思主义"
+  },
+  {
+   "type": "阶级群体",
+   "freq": 3,
+   "id": "地主"
+  },
+  {
+   "type": "思想理论",
+   "freq": 2,
+   "id": "主观主义"
+  },
+  {
+   "type": "人物",
+   "freq": 3,
+   "id": "蒋介石"
+  },
+  {
+   "type": "人物",
+   "freq": 3,
+   "id": "斯大林"
+  },
+  {
+   "type": "思想理论",
+   "freq": 2,
+   "id": "宗派主义"
+  },
+  {
+   "type": "阶级群体",
+   "freq": 6,
+   "id": "资产阶级"
+  },
+  {
+   "type": "事件",
+   "freq": 1,
+   "id": "五四运动"
+  },
+  {
+   "type": "地点",
+   "freq": 5,
+   "id": "苏联"
+  },
+  {
+   "type": "组织",
+   "freq": 2,
+   "id": "人民解放军"
+  },
+  {
+   "type": "阶级群体",
+   "freq": 14,
+   "id": "人民"
+  },
+  {
+   "type": "政策方法",
+   "freq": 5,
+   "id": "统一战线"
+  },
+  {
+   "type": "思想理论",
+   "freq": 2,
+   "id": "党八股"
+  },
+  {
+   "type": "阶级群体",
+   "freq": 10,
+   "id": "群众"
+  },
+  {
+   "type": "地点",
+   "freq": 3,
+   "id": "根据地"
+  },
+  {
+   "type": "阶级群体",
+   "freq": 3,
+   "id": "小资产阶级"
+  },
+  {
+   "type": "组织",
+   "freq": 1,
+   "id": "共产国际"
+  },
+  {
+   "type": "阶级群体",
+   "freq": 8,
+   "id": "无产阶级"
+  },
+  {
+   "type": "事件",
+   "freq": 1,
+   "id": "北伐战争"
+  }
+ ],
+ "links": [
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "工人",
+   "target": "人民"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "工人",
+   "target": "苏联"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "工人",
+   "target": "美国"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "工人",
+   "target": "日本"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "工人",
+   "target": "德国"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "日本",
+   "target": "德国"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "知识分子",
+   "target": "抗日战争"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "农民",
+   "target": "人民"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "农民",
+   "target": "日本"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "农民",
+   "target": "地主"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "农民",
+   "target": "买办"
+  },
+  {
+   "relation": "依靠",
+   "weight": 1,
+   "source": "陈独秀",
+   "target": "国民党"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "陈独秀",
+   "target": "人民"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "农会",
+   "target": "群众"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "农会",
+   "target": "农民"
+  },
+  {
+   "relation": "属于",
+   "weight": 2,
+   "source": "农会",
+   "target": "地主"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "希特勒",
+   "target": "人民"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "希特勒",
+   "target": "日本"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "希特勒",
+   "target": "德国"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "希特勒",
+   "target": "国民党"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "农民阶级",
+   "target": "武装斗争"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "农民阶级",
+   "target": "共产党"
+  },
+  {
+   "relation": "领导",
+   "weight": 2,
+   "source": "共产党",
+   "target": "人民"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "共产党",
+   "target": "群众"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "共产党",
+   "target": "党八股"
+  },
+  {
+   "relation": "依靠",
+   "weight": 1,
+   "source": "马克思列宁主义",
+   "target": "毛泽东"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "马克思列宁主义",
+   "target": "斯大林"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "马克思列宁主义",
+   "target": "人民"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "马克思列宁主义",
+   "target": "抗日战争"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "马克思列宁主义",
+   "target": "解放区"
+  },
+  {
+   "relation": "依靠",
+   "weight": 1,
+   "source": "马克思列宁主义",
+   "target": "陈独秀"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "马克思列宁主义",
+   "target": "主观主义"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "马克思列宁主义",
+   "target": "共产党"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "红军",
+   "target": "人民"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "红军",
+   "target": "日本"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "教条主义",
+   "target": "五四运动"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "抗日战争",
+   "target": "国民党"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "抗日战争",
+   "target": "共产党"
+  },
+  {
+   "relation": "领导",
+   "weight": 2,
+   "source": "抗日战争",
+   "target": "人民"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "抗日战争",
+   "target": "解放区"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "抗日战争",
+   "target": "农民"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "抗日战争",
+   "target": "工人"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "抗日战争",
+   "target": "群众"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "抗日战争",
+   "target": "日本"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "地主阶级",
+   "target": "农民"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "国民党",
+   "target": "农民"
+  },
+  {
+   "relation": "领导",
+   "weight": 2,
+   "source": "国民党",
+   "target": "人民"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "国民党",
+   "target": "根据地"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "国民党",
+   "target": "红军"
+  },
+  {
+   "relation": "反对",
+   "weight": 2,
+   "source": "国民党",
+   "target": "日本"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "国民党",
+   "target": "解放区"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "国民党",
+   "target": "苏联"
+  },
+  {
+   "relation": "依靠",
+   "weight": 1,
+   "source": "中国共产党",
+   "target": "毛泽东"
+  },
+  {
+   "relation": "属于",
+   "weight": 2,
+   "source": "中国共产党",
+   "target": "新民主主义"
+  },
+  {
+   "relation": "指导",
+   "weight": 1,
+   "source": "中国共产党",
+   "target": "共产国际"
+  },
+  {
+   "relation": "指导",
+   "weight": 3,
+   "source": "中国共产党",
+   "target": "人民"
+  },
+  {
+   "relation": "反对",
+   "weight": 2,
+   "source": "中国共产党",
+   "target": "国民党"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "中国共产党",
+   "target": "农民"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "中国共产党",
+   "target": "工人"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "中国共产党",
+   "target": "知识分子"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "中国共产党",
+   "target": "群众"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "中国共产党",
+   "target": "日本"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "中国共产党",
+   "target": "人民解放军"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "中国共产党",
+   "target": "蒋介石"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "中国共产党",
+   "target": "资产阶级"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "中国共产党",
+   "target": "北伐战争"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "武装斗争",
+   "target": "农民"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "土地革命战争",
+   "target": "小资产阶级"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "土地革命战争",
+   "target": "地主阶级"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "土地革命战争",
+   "target": "农民"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "土地革命战争",
+   "target": "买办"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "游击战争",
+   "target": "抗日战争"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "游击战争",
+   "target": "运动战"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "游击战争",
+   "target": "苏联"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "游击战争",
+   "target": "共产党"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "游击战争",
+   "target": "根据地"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "投降主义",
+   "target": "毛泽东"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "投降主义",
+   "target": "斯大林"
+  },
+  {
+   "relation": "依靠",
+   "weight": 2,
+   "source": "投降主义",
+   "target": "国民党"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "投降主义",
+   "target": "人民"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "毛泽东",
+   "target": "陈独秀"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "毛泽东",
+   "target": "国民党"
+  },
+  {
+   "relation": "提出",
+   "weight": 1,
+   "source": "新民主主义",
+   "target": "毛泽东"
+  },
+  {
+   "relation": "领导",
+   "weight": 3,
+   "source": "新民主主义",
+   "target": "人民"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "新民主主义",
+   "target": "共产国际"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "新民主主义",
+   "target": "根据地"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "新民主主义",
+   "target": "红军"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "新民主主义",
+   "target": "农民"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "新民主主义",
+   "target": "日本"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "马克思主义",
+   "target": "主观主义"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "马克思主义",
+   "target": "宗派主义"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "马克思主义",
+   "target": "党八股"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "马克思主义",
+   "target": "资产阶级"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "马克思主义",
+   "target": "共产党"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "马克思主义",
+   "target": "教条主义"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "马克思主义",
+   "target": "无产阶级"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "主观主义",
+   "target": "宗派主义"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "主观主义",
+   "target": "党八股"
+  },
+  {
+   "relation": "反对",
+   "weight": 2,
+   "source": "主观主义",
+   "target": "共产党"
+  },
+  {
+   "relation": "领导",
+   "weight": 2,
+   "source": "蒋介石",
+   "target": "人民"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "斯大林",
+   "target": "陈独秀"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "斯大林",
+   "target": "国民党"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "宗派主义",
+   "target": "党八股"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "宗派主义",
+   "target": "共产党"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "资产阶级",
+   "target": "北伐战争"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "资产阶级",
+   "target": "武装斗争"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "五四运动",
+   "target": "党八股"
+  },
+  {
+   "relation": "反对",
+   "weight": 2,
+   "source": "五四运动",
+   "target": "人民"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "五四运动",
+   "target": "共产党"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "苏联",
+   "target": "美国"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "苏联",
+   "target": "日本"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "苏联",
+   "target": "德国"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "人民解放军",
+   "target": "蒋介石"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "人民解放军",
+   "target": "解放区"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "人民解放军",
+   "target": "国民党"
+  },
+  {
+   "relation": "属于",
+   "weight": 2,
+   "source": "人民",
+   "target": "日本"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "人民",
+   "target": "苏联"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "人民",
+   "target": "美国"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "人民",
+   "target": "德国"
+  },
+  {
+   "relation": "提出",
+   "weight": 1,
+   "source": "统一战线",
+   "target": "抗日战争"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "统一战线",
+   "target": "国民党"
+  },
+  {
+   "relation": "属于",
+   "weight": 3,
+   "source": "统一战线",
+   "target": "共产党"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "统一战线",
+   "target": "人民"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "统一战线",
+   "target": "群众"
+  },
+  {
+   "relation": "提出",
+   "weight": 1,
+   "source": "统一战线",
+   "target": "红军"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "统一战线",
+   "target": "武装斗争"
+  },
+  {
+   "relation": "反对",
+   "weight": 2,
+   "source": "根据地",
+   "target": "人民"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "根据地",
+   "target": "日本"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "根据地",
+   "target": "群众"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "小资产阶级",
+   "target": "地主阶级"
+  },
+  {
+   "relation": "反对",
+   "weight": 1,
+   "source": "小资产阶级",
+   "target": "买办"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "小资产阶级",
+   "target": "武装斗争"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "小资产阶级",
+   "target": "共产党"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "共产国际",
+   "target": "投降主义"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "共产国际",
+   "target": "陈独秀"
+  },
+  {
+   "relation": "领导",
+   "weight": 1,
+   "source": "共产国际",
+   "target": "国民党"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "无产阶级",
+   "target": "毛泽东"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "无产阶级",
+   "target": "人民"
+  },
+  {
+   "relation": "属于",
+   "weight": 1,
+   "source": "无产阶级",
+   "target": "资产阶级"
+  },
+  {
+   "relation": "依靠",
+   "weight": 2,
+   "source": "无产阶级",
+   "target": "武装斗争"
+  }
+ ]
+}

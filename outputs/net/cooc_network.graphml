@@ -1,0 +1,1013 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d0" for="edge" attr.name="weight" attr.type="double" />
+  <graph edgedefault="undirected">
+    <node id="蒋介石" />
+    <node id="军队" />
+    <node id="敌人" />
+    <node id="抗日" />
+    <node id="解放区" />
+    <node id="资产阶级" />
+    <node id="日本" />
+    <node id="政府" />
+    <node id="同志" />
+    <node id="民主" />
+    <node id="政策" />
+    <node id="和平" />
+    <node id="进攻" />
+    <node id="内战" />
+    <node id="力量" />
+    <node id="胜利" />
+    <node id="团结" />
+    <node id="领导" />
+    <node id="美国" />
+    <node id="全国" />
+    <node id="反动" />
+    <node id="抗战" />
+    <node id="人民解放军" />
+    <node id="组织" />
+    <node id="统一战线" />
+    <node id="民族" />
+    <node id="苏联" />
+    <node id="歼灭" />
+    <node id="错误" />
+    <node id="政治" />
+    <node id="地主" />
+    <node id="任务" />
+    <node id="农民" />
+    <node id="发展" />
+    <node id="生产" />
+    <node id="干部" />
+    <node id="土地" />
+    <node id="方针" />
+    <node id="准备" />
+    <node id="土地改革" />
+    <node id="根据地" />
+    <node id="我军" />
+    <node id="知识分子" />
+    <node id="中农" />
+    <node id="法西斯" />
+    <node id="富农" />
+    <node id="作战" />
+    <node id="解决" />
+    <node id="投降" />
+    <node id="军事" />
+    <edge source="蒋介石" target="政府">
+      <data key="d0">52.0</data>
+    </edge>
+    <edge source="蒋介石" target="日本">
+      <data key="d0">30.0</data>
+    </edge>
+    <edge source="蒋介石" target="全国">
+      <data key="d0">25.0</data>
+    </edge>
+    <edge source="蒋介石" target="军队">
+      <data key="d0">25.0</data>
+    </edge>
+    <edge source="蒋介石" target="政策">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="蒋介石" target="内战">
+      <data key="d0">60.0</data>
+    </edge>
+    <edge source="蒋介石" target="政治">
+      <data key="d0">25.0</data>
+    </edge>
+    <edge source="蒋介石" target="和平">
+      <data key="d0">30.0</data>
+    </edge>
+    <edge source="蒋介石" target="进攻">
+      <data key="d0">30.0</data>
+    </edge>
+    <edge source="蒋介石" target="民主">
+      <data key="d0">28.0</data>
+    </edge>
+    <edge source="蒋介石" target="军事">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="蒋介石" target="美国">
+      <data key="d0">62.0</data>
+    </edge>
+    <edge source="蒋介石" target="反动">
+      <data key="d0">46.0</data>
+    </edge>
+    <edge source="军队" target="政治">
+      <data key="d0">45.0</data>
+    </edge>
+    <edge source="军队" target="民主">
+      <data key="d0">41.0</data>
+    </edge>
+    <edge source="军队" target="敌人">
+      <data key="d0">33.0</data>
+    </edge>
+    <edge source="军队" target="组织">
+      <data key="d0">42.0</data>
+    </edge>
+    <edge source="军队" target="发展">
+      <data key="d0">31.0</data>
+    </edge>
+    <edge source="军队" target="进攻">
+      <data key="d0">39.0</data>
+    </edge>
+    <edge source="军队" target="作战">
+      <data key="d0">32.0</data>
+    </edge>
+    <edge source="军队" target="反动">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="军队" target="军事">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="军队" target="政府">
+      <data key="d0">79.0</data>
+    </edge>
+    <edge source="军队" target="领导">
+      <data key="d0">34.0</data>
+    </edge>
+    <edge source="军队" target="抗日">
+      <data key="d0">64.0</data>
+    </edge>
+    <edge source="军队" target="日本">
+      <data key="d0">42.0</data>
+    </edge>
+    <edge source="军队" target="团结">
+      <data key="d0">25.0</data>
+    </edge>
+    <edge source="军队" target="全国">
+      <data key="d0">31.0</data>
+    </edge>
+    <edge source="军队" target="抗战">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="军队" target="准备">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="军队" target="根据地">
+      <data key="d0">21.0</data>
+    </edge>
+    <edge source="军队" target="生产">
+      <data key="d0">24.0</data>
+    </edge>
+    <edge source="军队" target="解放区">
+      <data key="d0">67.0</data>
+    </edge>
+    <edge source="敌人" target="团结">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="敌人" target="土地">
+      <data key="d0">22.0</data>
+    </edge>
+    <edge source="敌人" target="政策">
+      <data key="d0">29.0</data>
+    </edge>
+    <edge source="敌人" target="组织">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="敌人" target="我军">
+      <data key="d0">21.0</data>
+    </edge>
+    <edge source="敌人" target="进攻">
+      <data key="d0">77.0</data>
+    </edge>
+    <edge source="敌人" target="军事">
+      <data key="d0">32.0</data>
+    </edge>
+    <edge source="敌人" target="准备">
+      <data key="d0">28.0</data>
+    </edge>
+    <edge source="敌人" target="根据地">
+      <data key="d0">52.0</data>
+    </edge>
+    <edge source="敌人" target="作战">
+      <data key="d0">43.0</data>
+    </edge>
+    <edge source="敌人" target="力量">
+      <data key="d0">63.0</data>
+    </edge>
+    <edge source="敌人" target="任务">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="敌人" target="胜利">
+      <data key="d0">37.0</data>
+    </edge>
+    <edge source="敌人" target="发展">
+      <data key="d0">34.0</data>
+    </edge>
+    <edge source="敌人" target="全国">
+      <data key="d0">21.0</data>
+    </edge>
+    <edge source="敌人" target="日本">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="敌人" target="民族">
+      <data key="d0">34.0</data>
+    </edge>
+    <edge source="敌人" target="政治">
+      <data key="d0">24.0</data>
+    </edge>
+    <edge source="敌人" target="抗日">
+      <data key="d0">34.0</data>
+    </edge>
+    <edge source="敌人" target="投降">
+      <data key="d0">21.0</data>
+    </edge>
+    <edge source="敌人" target="错误">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="敌人" target="歼灭">
+      <data key="d0">27.0</data>
+    </edge>
+    <edge source="抗日" target="日本">
+      <data key="d0">74.0</data>
+    </edge>
+    <edge source="抗日" target="民族">
+      <data key="d0">124.0</data>
+    </edge>
+    <edge source="抗日" target="资产阶级">
+      <data key="d0">43.0</data>
+    </edge>
+    <edge source="抗日" target="进攻">
+      <data key="d0">27.0</data>
+    </edge>
+    <edge source="抗日" target="地主">
+      <data key="d0">22.0</data>
+    </edge>
+    <edge source="抗日" target="政府">
+      <data key="d0">66.0</data>
+    </edge>
+    <edge source="抗日" target="政策">
+      <data key="d0">84.0</data>
+    </edge>
+    <edge source="抗日" target="统一战线">
+      <data key="d0">121.0</data>
+    </edge>
+    <edge source="抗日" target="发展">
+      <data key="d0">46.0</data>
+    </edge>
+    <edge source="抗日" target="土地">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="抗日" target="胜利">
+      <data key="d0">51.0</data>
+    </edge>
+    <edge source="抗日" target="内战">
+      <data key="d0">31.0</data>
+    </edge>
+    <edge source="抗日" target="方针">
+      <data key="d0">22.0</data>
+    </edge>
+    <edge source="抗日" target="全国">
+      <data key="d0">54.0</data>
+    </edge>
+    <edge source="抗日" target="政治">
+      <data key="d0">70.0</data>
+    </edge>
+    <edge source="抗日" target="军事">
+      <data key="d0">25.0</data>
+    </edge>
+    <edge source="抗日" target="任务">
+      <data key="d0">24.0</data>
+    </edge>
+    <edge source="抗日" target="和平">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="抗日" target="根据地">
+      <data key="d0">63.0</data>
+    </edge>
+    <edge source="抗日" target="团结">
+      <data key="d0">70.0</data>
+    </edge>
+    <edge source="抗日" target="组织">
+      <data key="d0">35.0</data>
+    </edge>
+    <edge source="抗日" target="民主">
+      <data key="d0">89.0</data>
+    </edge>
+    <edge source="抗日" target="准备">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="抗日" target="抗战">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="抗日" target="领导">
+      <data key="d0">38.0</data>
+    </edge>
+    <edge source="抗日" target="同志">
+      <data key="d0">22.0</data>
+    </edge>
+    <edge source="抗日" target="投降">
+      <data key="d0">45.0</data>
+    </edge>
+    <edge source="抗日" target="力量">
+      <data key="d0">47.0</data>
+    </edge>
+    <edge source="抗日" target="作战">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="抗日" target="农民">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="抗日" target="解放区">
+      <data key="d0">43.0</data>
+    </edge>
+    <edge source="解放区" target="进攻">
+      <data key="d0">44.0</data>
+    </edge>
+    <edge source="解放区" target="力量">
+      <data key="d0">22.0</data>
+    </edge>
+    <edge source="解放区" target="发展">
+      <data key="d0">22.0</data>
+    </edge>
+    <edge source="解放区" target="民主">
+      <data key="d0">24.0</data>
+    </edge>
+    <edge source="解放区" target="政府">
+      <data key="d0">33.0</data>
+    </edge>
+    <edge source="资产阶级" target="发展">
+      <data key="d0">36.0</data>
+    </edge>
+    <edge source="资产阶级" target="地主">
+      <data key="d0">81.0</data>
+    </edge>
+    <edge source="资产阶级" target="民族">
+      <data key="d0">115.0</data>
+    </edge>
+    <edge source="资产阶级" target="政治">
+      <data key="d0">53.0</data>
+    </edge>
+    <edge source="资产阶级" target="民主">
+      <data key="d0">102.0</data>
+    </edge>
+    <edge source="资产阶级" target="领导">
+      <data key="d0">42.0</data>
+    </edge>
+    <edge source="资产阶级" target="农民">
+      <data key="d0">69.0</data>
+    </edge>
+    <edge source="资产阶级" target="组织">
+      <data key="d0">24.0</data>
+    </edge>
+    <edge source="资产阶级" target="政策">
+      <data key="d0">31.0</data>
+    </edge>
+    <edge source="资产阶级" target="统一战线">
+      <data key="d0">37.0</data>
+    </edge>
+    <edge source="资产阶级" target="知识分子">
+      <data key="d0">34.0</data>
+    </edge>
+    <edge source="资产阶级" target="反动">
+      <data key="d0">29.0</data>
+    </edge>
+    <edge source="日本" target="投降">
+      <data key="d0">58.0</data>
+    </edge>
+    <edge source="日本" target="政府">
+      <data key="d0">42.0</data>
+    </edge>
+    <edge source="日本" target="美国">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="日本" target="民族">
+      <data key="d0">48.0</data>
+    </edge>
+    <edge source="日本" target="进攻">
+      <data key="d0">53.0</data>
+    </edge>
+    <edge source="日本" target="准备">
+      <data key="d0">28.0</data>
+    </edge>
+    <edge source="日本" target="组织">
+      <data key="d0">24.0</data>
+    </edge>
+    <edge source="日本" target="统一战线">
+      <data key="d0">24.0</data>
+    </edge>
+    <edge source="日本" target="力量">
+      <data key="d0">44.0</data>
+    </edge>
+    <edge source="日本" target="政策">
+      <data key="d0">48.0</data>
+    </edge>
+    <edge source="日本" target="内战">
+      <data key="d0">30.0</data>
+    </edge>
+    <edge source="日本" target="和平">
+      <data key="d0">24.0</data>
+    </edge>
+    <edge source="日本" target="苏联">
+      <data key="d0">29.0</data>
+    </edge>
+    <edge source="日本" target="政治">
+      <data key="d0">30.0</data>
+    </edge>
+    <edge source="日本" target="民主">
+      <data key="d0">42.0</data>
+    </edge>
+    <edge source="日本" target="抗战">
+      <data key="d0">28.0</data>
+    </edge>
+    <edge source="日本" target="作战">
+      <data key="d0">21.0</data>
+    </edge>
+    <edge source="日本" target="团结">
+      <data key="d0">25.0</data>
+    </edge>
+    <edge source="日本" target="胜利">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="日本" target="全国">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="日本" target="发展">
+      <data key="d0">22.0</data>
+    </edge>
+    <edge source="日本" target="法西斯">
+      <data key="d0">25.0</data>
+    </edge>
+    <edge source="日本" target="反动">
+      <data key="d0">22.0</data>
+    </edge>
+    <edge source="政府" target="农民">
+      <data key="d0">21.0</data>
+    </edge>
+    <edge source="政府" target="民主">
+      <data key="d0">124.0</data>
+    </edge>
+    <edge source="政府" target="组织">
+      <data key="d0">36.0</data>
+    </edge>
+    <edge source="政府" target="全国">
+      <data key="d0">34.0</data>
+    </edge>
+    <edge source="政府" target="领导">
+      <data key="d0">38.0</data>
+    </edge>
+    <edge source="政府" target="土地">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="政府" target="民族">
+      <data key="d0">40.0</data>
+    </edge>
+    <edge source="政府" target="团结">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="政府" target="政策">
+      <data key="d0">61.0</data>
+    </edge>
+    <edge source="政府" target="军事">
+      <data key="d0">37.0</data>
+    </edge>
+    <edge source="政府" target="反动">
+      <data key="d0">92.0</data>
+    </edge>
+    <edge source="政府" target="和平">
+      <data key="d0">42.0</data>
+    </edge>
+    <edge source="政府" target="抗战">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="政府" target="力量">
+      <data key="d0">30.0</data>
+    </edge>
+    <edge source="政府" target="政治">
+      <data key="d0">35.0</data>
+    </edge>
+    <edge source="政府" target="内战">
+      <data key="d0">37.0</data>
+    </edge>
+    <edge source="政府" target="进攻">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="政府" target="美国">
+      <data key="d0">43.0</data>
+    </edge>
+    <edge source="政府" target="人民解放军">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="同志" target="政治">
+      <data key="d0">29.0</data>
+    </edge>
+    <edge source="同志" target="胜利">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="同志" target="组织">
+      <data key="d0">29.0</data>
+    </edge>
+    <edge source="同志" target="错误">
+      <data key="d0">66.0</data>
+    </edge>
+    <edge source="同志" target="政策">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="同志" target="发展">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="同志" target="领导">
+      <data key="d0">57.0</data>
+    </edge>
+    <edge source="同志" target="全国">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="同志" target="团结">
+      <data key="d0">33.0</data>
+    </edge>
+    <edge source="民主" target="农民">
+      <data key="d0">55.0</data>
+    </edge>
+    <edge source="民主" target="政治">
+      <data key="d0">90.0</data>
+    </edge>
+    <edge source="民主" target="组织">
+      <data key="d0">34.0</data>
+    </edge>
+    <edge source="民主" target="全国">
+      <data key="d0">68.0</data>
+    </edge>
+    <edge source="民主" target="领导">
+      <data key="d0">83.0</data>
+    </edge>
+    <edge source="民主" target="土地">
+      <data key="d0">33.0</data>
+    </edge>
+    <edge source="民主" target="民族">
+      <data key="d0">89.0</data>
+    </edge>
+    <edge source="民主" target="力量">
+      <data key="d0">48.0</data>
+    </edge>
+    <edge source="民主" target="发展">
+      <data key="d0">57.0</data>
+    </edge>
+    <edge source="民主" target="任务">
+      <data key="d0">53.0</data>
+    </edge>
+    <edge source="民主" target="胜利">
+      <data key="d0">43.0</data>
+    </edge>
+    <edge source="民主" target="和平">
+      <data key="d0">52.0</data>
+    </edge>
+    <edge source="民主" target="内战">
+      <data key="d0">30.0</data>
+    </edge>
+    <edge source="民主" target="政策">
+      <data key="d0">44.0</data>
+    </edge>
+    <edge source="民主" target="统一战线">
+      <data key="d0">44.0</data>
+    </edge>
+    <edge source="民主" target="团结">
+      <data key="d0">51.0</data>
+    </edge>
+    <edge source="民主" target="抗战">
+      <data key="d0">28.0</data>
+    </edge>
+    <edge source="民主" target="反动">
+      <data key="d0">65.0</data>
+    </edge>
+    <edge source="民主" target="根据地">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="民主" target="法西斯">
+      <data key="d0">28.0</data>
+    </edge>
+    <edge source="民主" target="美国">
+      <data key="d0">30.0</data>
+    </edge>
+    <edge source="政策" target="力量">
+      <data key="d0">29.0</data>
+    </edge>
+    <edge source="政策" target="发展">
+      <data key="d0">36.0</data>
+    </edge>
+    <edge source="政策" target="错误">
+      <data key="d0">47.0</data>
+    </edge>
+    <edge source="政策" target="土地">
+      <data key="d0">41.0</data>
+    </edge>
+    <edge source="政策" target="领导">
+      <data key="d0">25.0</data>
+    </edge>
+    <edge source="政策" target="方针">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="政策" target="民族">
+      <data key="d0">49.0</data>
+    </edge>
+    <edge source="政策" target="统一战线">
+      <data key="d0">41.0</data>
+    </edge>
+    <edge source="政策" target="内战">
+      <data key="d0">29.0</data>
+    </edge>
+    <edge source="政策" target="政治">
+      <data key="d0">33.0</data>
+    </edge>
+    <edge source="政策" target="反动">
+      <data key="d0">46.0</data>
+    </edge>
+    <edge source="政策" target="全国">
+      <data key="d0">25.0</data>
+    </edge>
+    <edge source="政策" target="地主">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="政策" target="团结">
+      <data key="d0">24.0</data>
+    </edge>
+    <edge source="政策" target="胜利">
+      <data key="d0">21.0</data>
+    </edge>
+    <edge source="政策" target="美国">
+      <data key="d0">28.0</data>
+    </edge>
+    <edge source="和平" target="内战">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="和平" target="解决">
+      <data key="d0">21.0</data>
+    </edge>
+    <edge source="和平" target="反动">
+      <data key="d0">36.0</data>
+    </edge>
+    <edge source="进攻" target="政治">
+      <data key="d0">25.0</data>
+    </edge>
+    <edge source="进攻" target="胜利">
+      <data key="d0">24.0</data>
+    </edge>
+    <edge source="进攻" target="军事">
+      <data key="d0">25.0</data>
+    </edge>
+    <edge source="进攻" target="准备">
+      <data key="d0">33.0</data>
+    </edge>
+    <edge source="进攻" target="根据地">
+      <data key="d0">22.0</data>
+    </edge>
+    <edge source="进攻" target="作战">
+      <data key="d0">33.0</data>
+    </edge>
+    <edge source="进攻" target="力量">
+      <data key="d0">25.0</data>
+    </edge>
+    <edge source="进攻" target="反动">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="内战" target="全国">
+      <data key="d0">35.0</data>
+    </edge>
+    <edge source="内战" target="政治">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="内战" target="反动">
+      <data key="d0">24.0</data>
+    </edge>
+    <edge source="内战" target="准备">
+      <data key="d0">28.0</data>
+    </edge>
+    <edge source="内战" target="投降">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="内战" target="美国">
+      <data key="d0">28.0</data>
+    </edge>
+    <edge source="力量" target="领导">
+      <data key="d0">25.0</data>
+    </edge>
+    <edge source="力量" target="农民">
+      <data key="d0">24.0</data>
+    </edge>
+    <edge source="力量" target="全国">
+      <data key="d0">28.0</data>
+    </edge>
+    <edge source="力量" target="发展">
+      <data key="d0">39.0</data>
+    </edge>
+    <edge source="力量" target="组织">
+      <data key="d0">44.0</data>
+    </edge>
+    <edge source="力量" target="军事">
+      <data key="d0">36.0</data>
+    </edge>
+    <edge source="力量" target="政治">
+      <data key="d0">37.0</data>
+    </edge>
+    <edge source="力量" target="任务">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="力量" target="准备">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="力量" target="抗战">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="力量" target="胜利">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="力量" target="团结">
+      <data key="d0">30.0</data>
+    </edge>
+    <edge source="力量" target="反动">
+      <data key="d0">45.0</data>
+    </edge>
+    <edge source="胜利" target="政治">
+      <data key="d0">40.0</data>
+    </edge>
+    <edge source="胜利" target="发展">
+      <data key="d0">33.0</data>
+    </edge>
+    <edge source="胜利" target="全国">
+      <data key="d0">45.0</data>
+    </edge>
+    <edge source="胜利" target="民族">
+      <data key="d0">35.0</data>
+    </edge>
+    <edge source="胜利" target="抗战">
+      <data key="d0">37.0</data>
+    </edge>
+    <edge source="胜利" target="领导">
+      <data key="d0">38.0</data>
+    </edge>
+    <edge source="胜利" target="团结">
+      <data key="d0">21.0</data>
+    </edge>
+    <edge source="团结" target="全国">
+      <data key="d0">59.0</data>
+    </edge>
+    <edge source="团结" target="抗战">
+      <data key="d0">31.0</data>
+    </edge>
+    <edge source="团结" target="政治">
+      <data key="d0">38.0</data>
+    </edge>
+    <edge source="团结" target="民族">
+      <data key="d0">42.0</data>
+    </edge>
+    <edge source="团结" target="领导">
+      <data key="d0">25.0</data>
+    </edge>
+    <edge source="团结" target="统一战线">
+      <data key="d0">32.0</data>
+    </edge>
+    <edge source="团结" target="反动">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="领导" target="生产">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="领导" target="农民">
+      <data key="d0">44.0</data>
+    </edge>
+    <edge source="领导" target="组织">
+      <data key="d0">54.0</data>
+    </edge>
+    <edge source="领导" target="政治">
+      <data key="d0">47.0</data>
+    </edge>
+    <edge source="领导" target="全国">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="领导" target="发展">
+      <data key="d0">35.0</data>
+    </edge>
+    <edge source="领导" target="任务">
+      <data key="d0">31.0</data>
+    </edge>
+    <edge source="领导" target="错误">
+      <data key="d0">38.0</data>
+    </edge>
+    <edge source="领导" target="军事">
+      <data key="d0">21.0</data>
+    </edge>
+    <edge source="领导" target="土地">
+      <data key="d0">29.0</data>
+    </edge>
+    <edge source="领导" target="干部">
+      <data key="d0">45.0</data>
+    </edge>
+    <edge source="领导" target="民族">
+      <data key="d0">32.0</data>
+    </edge>
+    <edge source="领导" target="统一战线">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="领导" target="根据地">
+      <data key="d0">27.0</data>
+    </edge>
+    <edge source="美国" target="苏联">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="美国" target="反动">
+      <data key="d0">63.0</data>
+    </edge>
+    <edge source="全国" target="政治">
+      <data key="d0">46.0</data>
+    </edge>
+    <edge source="全国" target="发展">
+      <data key="d0">35.0</data>
+    </edge>
+    <edge source="全国" target="组织">
+      <data key="d0">29.0</data>
+    </edge>
+    <edge source="全国" target="任务">
+      <data key="d0">34.0</data>
+    </edge>
+    <edge source="全国" target="民族">
+      <data key="d0">37.0</data>
+    </edge>
+    <edge source="全国" target="抗战">
+      <data key="d0">38.0</data>
+    </edge>
+    <edge source="全国" target="统一战线">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="全国" target="准备">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="全国" target="反动">
+      <data key="d0">33.0</data>
+    </edge>
+    <edge source="反动" target="发展">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="反动" target="地主">
+      <data key="d0">21.0</data>
+    </edge>
+    <edge source="反动" target="政治">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="反动" target="民族">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="反动" target="人民解放军">
+      <data key="d0">24.0</data>
+    </edge>
+    <edge source="抗战" target="政治">
+      <data key="d0">32.0</data>
+    </edge>
+    <edge source="抗战" target="民族">
+      <data key="d0">34.0</data>
+    </edge>
+    <edge source="抗战" target="统一战线">
+      <data key="d0">21.0</data>
+    </edge>
+    <edge source="抗战" target="投降">
+      <data key="d0">22.0</data>
+    </edge>
+    <edge source="组织" target="政治">
+      <data key="d0">79.0</data>
+    </edge>
+    <edge source="组织" target="农民">
+      <data key="d0">58.0</data>
+    </edge>
+    <edge source="组织" target="发展">
+      <data key="d0">53.0</data>
+    </edge>
+    <edge source="组织" target="错误">
+      <data key="d0">35.0</data>
+    </edge>
+    <edge source="组织" target="土地">
+      <data key="d0">34.0</data>
+    </edge>
+    <edge source="组织" target="军事">
+      <data key="d0">28.0</data>
+    </edge>
+    <edge source="组织" target="任务">
+      <data key="d0">21.0</data>
+    </edge>
+    <edge source="组织" target="生产">
+      <data key="d0">38.0</data>
+    </edge>
+    <edge source="组织" target="统一战线">
+      <data key="d0">25.0</data>
+    </edge>
+    <edge source="组织" target="干部">
+      <data key="d0">21.0</data>
+    </edge>
+    <edge source="统一战线" target="民族">
+      <data key="d0">137.0</data>
+    </edge>
+    <edge source="统一战线" target="发展">
+      <data key="d0">29.0</data>
+    </edge>
+    <edge source="统一战线" target="政治">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="民族" target="政治">
+      <data key="d0">41.0</data>
+    </edge>
+    <edge source="民族" target="农民">
+      <data key="d0">29.0</data>
+    </edge>
+    <edge source="民族" target="地主">
+      <data key="d0">21.0</data>
+    </edge>
+    <edge source="民族" target="任务">
+      <data key="d0">32.0</data>
+    </edge>
+    <edge source="民族" target="发展">
+      <data key="d0">46.0</data>
+    </edge>
+    <edge source="错误" target="发展">
+      <data key="d0">21.0</data>
+    </edge>
+    <edge source="错误" target="政治">
+      <data key="d0">28.0</data>
+    </edge>
+    <edge source="错误" target="干部">
+      <data key="d0">21.0</data>
+    </edge>
+    <edge source="政治" target="地主">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="政治" target="农民">
+      <data key="d0">31.0</data>
+    </edge>
+    <edge source="政治" target="任务">
+      <data key="d0">35.0</data>
+    </edge>
+    <edge source="政治" target="军事">
+      <data key="d0">120.0</data>
+    </edge>
+    <edge source="政治" target="发展">
+      <data key="d0">42.0</data>
+    </edge>
+    <edge source="政治" target="解决">
+      <data key="d0">28.0</data>
+    </edge>
+    <edge source="政治" target="准备">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="地主" target="农民">
+      <data key="d0">82.0</data>
+    </edge>
+    <edge source="地主" target="富农">
+      <data key="d0">62.0</data>
+    </edge>
+    <edge source="地主" target="土地">
+      <data key="d0">64.0</data>
+    </edge>
+    <edge source="任务" target="发展">
+      <data key="d0">28.0</data>
+    </edge>
+    <edge source="任务" target="生产">
+      <data key="d0">22.0</data>
+    </edge>
+    <edge source="农民" target="土地">
+      <data key="d0">70.0</data>
+    </edge>
+    <edge source="农民" target="知识分子">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="农民" target="发展">
+      <data key="d0">31.0</data>
+    </edge>
+    <edge source="农民" target="生产">
+      <data key="d0">37.0</data>
+    </edge>
+    <edge source="发展" target="生产">
+      <data key="d0">88.0</data>
+    </edge>
+    <edge source="发展" target="军事">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="发展" target="根据地">
+      <data key="d0">43.0</data>
+    </edge>
+    <edge source="发展" target="土地">
+      <data key="d0">30.0</data>
+    </edge>
+    <edge source="生产" target="土地">
+      <data key="d0">26.0</data>
+    </edge>
+    <edge source="生产" target="解决">
+      <data key="d0">20.0</data>
+    </edge>
+    <edge source="土地" target="解决">
+      <data key="d0">30.0</data>
+    </edge>
+    <edge source="土地" target="富农">
+      <data key="d0">38.0</data>
+    </edge>
+    <edge source="土地" target="中农">
+      <data key="d0">32.0</data>
+    </edge>
+    <edge source="土地" target="土地改革">
+      <data key="d0">108.0</data>
+    </edge>
+    <edge source="方针" target="作战">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="准备" target="投降">
+      <data key="d0">23.0</data>
+    </edge>
+    <edge source="作战" target="军事">
+      <data key="d0">22.0</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,753 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d3" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d2" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d1" for="node" attr.name="freq" attr.type="double" />
+  <key id="d0" for="node" attr.name="type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="工人">
+      <data key="d0">阶级群体</data>
+      <data key="d1">7.0</data>
+    </node>
+    <node id="日本">
+      <data key="d0">地点</data>
+      <data key="d1">11.0</data>
+    </node>
+    <node id="知识分子">
+      <data key="d0">阶级群体</data>
+      <data key="d1">1.0</data>
+    </node>
+    <node id="农民">
+      <data key="d0">阶级群体</data>
+      <data key="d1">10.0</data>
+    </node>
+    <node id="陈独秀">
+      <data key="d0">人物</data>
+      <data key="d1">1.0</data>
+    </node>
+    <node id="农会">
+      <data key="d0">组织</data>
+      <data key="d1">1.0</data>
+    </node>
+    <node id="希特勒">
+      <data key="d0">人物</data>
+      <data key="d1">3.0</data>
+    </node>
+    <node id="农民阶级">
+      <data key="d0">阶级群体</data>
+      <data key="d1">2.0</data>
+    </node>
+    <node id="运动战">
+      <data key="d0">政策方法</data>
+      <data key="d1">2.0</data>
+    </node>
+    <node id="共产党">
+      <data key="d0">组织</data>
+      <data key="d1">10.0</data>
+    </node>
+    <node id="马克思列宁主义">
+      <data key="d0">思想理论</data>
+      <data key="d1">3.0</data>
+    </node>
+    <node id="红军">
+      <data key="d0">组织</data>
+      <data key="d1">5.0</data>
+    </node>
+    <node id="德国">
+      <data key="d0">地点</data>
+      <data key="d1">4.0</data>
+    </node>
+    <node id="教条主义">
+      <data key="d0">思想理论</data>
+      <data key="d1">1.0</data>
+    </node>
+    <node id="抗日战争">
+      <data key="d0">事件</data>
+      <data key="d1">10.0</data>
+    </node>
+    <node id="地主阶级">
+      <data key="d0">阶级群体</data>
+      <data key="d1">3.0</data>
+    </node>
+    <node id="国民党">
+      <data key="d0">组织</data>
+      <data key="d1">8.0</data>
+    </node>
+    <node id="中国共产党">
+      <data key="d0">组织</data>
+      <data key="d1">10.0</data>
+    </node>
+    <node id="买办">
+      <data key="d0">阶级群体</data>
+      <data key="d1">2.0</data>
+    </node>
+    <node id="武装斗争">
+      <data key="d0">政策方法</data>
+      <data key="d1">2.0</data>
+    </node>
+    <node id="土地革命战争">
+      <data key="d0">事件</data>
+      <data key="d1">2.0</data>
+    </node>
+    <node id="美国">
+      <data key="d0">地点</data>
+      <data key="d1">2.0</data>
+    </node>
+    <node id="游击战争">
+      <data key="d0">政策方法</data>
+      <data key="d1">2.0</data>
+    </node>
+    <node id="投降主义">
+      <data key="d0">思想理论</data>
+      <data key="d1">2.0</data>
+    </node>
+    <node id="解放区">
+      <data key="d0">地点</data>
+      <data key="d1">2.0</data>
+    </node>
+    <node id="毛泽东">
+      <data key="d0">人物</data>
+      <data key="d1">3.0</data>
+    </node>
+    <node id="新民主主义">
+      <data key="d0">思想理论</data>
+      <data key="d1">3.0</data>
+    </node>
+    <node id="马克思主义">
+      <data key="d0">思想理论</data>
+      <data key="d1">2.0</data>
+    </node>
+    <node id="地主">
+      <data key="d0">阶级群体</data>
+      <data key="d1">3.0</data>
+    </node>
+    <node id="主观主义">
+      <data key="d0">思想理论</data>
+      <data key="d1">2.0</data>
+    </node>
+    <node id="蒋介石">
+      <data key="d0">人物</data>
+      <data key="d1">3.0</data>
+    </node>
+    <node id="斯大林">
+      <data key="d0">人物</data>
+      <data key="d1">3.0</data>
+    </node>
+    <node id="宗派主义">
+      <data key="d0">思想理论</data>
+      <data key="d1">2.0</data>
+    </node>
+    <node id="资产阶级">
+      <data key="d0">阶级群体</data>
+      <data key="d1">6.0</data>
+    </node>
+    <node id="五四运动">
+      <data key="d0">事件</data>
+      <data key="d1">1.0</data>
+    </node>
+    <node id="苏联">
+      <data key="d0">地点</data>
+      <data key="d1">5.0</data>
+    </node>
+    <node id="人民解放军">
+      <data key="d0">组织</data>
+      <data key="d1">2.0</data>
+    </node>
+    <node id="人民">
+      <data key="d0">阶级群体</data>
+      <data key="d1">14.0</data>
+    </node>
+    <node id="统一战线">
+      <data key="d0">政策方法</data>
+      <data key="d1">5.0</data>
+    </node>
+    <node id="党八股">
+      <data key="d0">思想理论</data>
+      <data key="d1">2.0</data>
+    </node>
+    <node id="群众">
+      <data key="d0">阶级群体</data>
+      <data key="d1">10.0</data>
+    </node>
+    <node id="根据地">
+      <data key="d0">地点</data>
+      <data key="d1">3.0</data>
+    </node>
+    <node id="小资产阶级">
+      <data key="d0">阶级群体</data>
+      <data key="d1">3.0</data>
+    </node>
+    <node id="共产国际">
+      <data key="d0">组织</data>
+      <data key="d1">1.0</data>
+    </node>
+    <node id="无产阶级">
+      <data key="d0">阶级群体</data>
+      <data key="d1">8.0</data>
+    </node>
+    <node id="北伐战争">
+      <data key="d0">事件</data>
+      <data key="d1">1.0</data>
+    </node>
+    <edge source="工人" target="人民">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="工人" target="苏联">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="工人" target="美国">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="工人" target="日本">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="工人" target="德国">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="工人" target="抗日战争">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="工人" target="中国共产党">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="日本" target="德国">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="日本" target="农民">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="日本" target="希特勒">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="日本" target="红军">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="日本" target="抗日战争">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="日本" target="国民党">
+      <data key="d2">反对</data>
+      <data key="d3">2.0</data>
+    </edge>
+    <edge source="日本" target="中国共产党">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="日本" target="新民主主义">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="日本" target="苏联">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="日本" target="人民">
+      <data key="d2">属于</data>
+      <data key="d3">2.0</data>
+    </edge>
+    <edge source="日本" target="根据地">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="知识分子" target="抗日战争">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="知识分子" target="中国共产党">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="农民" target="人民">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="农民" target="地主">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="农民" target="买办">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="农民" target="农会">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="农民" target="抗日战争">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="农民" target="地主阶级">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="农民" target="国民党">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="农民" target="中国共产党">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="农民" target="武装斗争">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="农民" target="土地革命战争">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="农民" target="新民主主义">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="陈独秀" target="国民党">
+      <data key="d2">依靠</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="陈独秀" target="人民">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="陈独秀" target="马克思列宁主义">
+      <data key="d2">依靠</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="陈独秀" target="毛泽东">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="陈独秀" target="斯大林">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="陈独秀" target="共产国际">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="农会" target="群众">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="农会" target="地主">
+      <data key="d2">属于</data>
+      <data key="d3">2.0</data>
+    </edge>
+    <edge source="希特勒" target="人民">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="希特勒" target="德国">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="希特勒" target="国民党">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="农民阶级" target="武装斗争">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="农民阶级" target="共产党">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="运动战" target="游击战争">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="共产党" target="人民">
+      <data key="d2">领导</data>
+      <data key="d3">2.0</data>
+    </edge>
+    <edge source="共产党" target="群众">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="共产党" target="党八股">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="共产党" target="马克思列宁主义">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="共产党" target="抗日战争">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="共产党" target="游击战争">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="共产党" target="马克思主义">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="共产党" target="主观主义">
+      <data key="d2">反对</data>
+      <data key="d3">2.0</data>
+    </edge>
+    <edge source="共产党" target="宗派主义">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="共产党" target="五四运动">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="共产党" target="统一战线">
+      <data key="d2">属于</data>
+      <data key="d3">3.0</data>
+    </edge>
+    <edge source="共产党" target="小资产阶级">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="马克思列宁主义" target="毛泽东">
+      <data key="d2">依靠</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="马克思列宁主义" target="斯大林">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="马克思列宁主义" target="人民">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="马克思列宁主义" target="抗日战争">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="马克思列宁主义" target="解放区">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="马克思列宁主义" target="主观主义">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="红军" target="人民">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="红军" target="国民党">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="红军" target="新民主主义">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="红军" target="统一战线">
+      <data key="d2">提出</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="德国" target="苏联">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="德国" target="人民">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="教条主义" target="五四运动">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="教条主义" target="马克思主义">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="抗日战争" target="国民党">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="抗日战争" target="人民">
+      <data key="d2">领导</data>
+      <data key="d3">2.0</data>
+    </edge>
+    <edge source="抗日战争" target="解放区">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="抗日战争" target="群众">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="抗日战争" target="游击战争">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="抗日战争" target="统一战线">
+      <data key="d2">提出</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="地主阶级" target="土地革命战争">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="地主阶级" target="小资产阶级">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="国民党" target="人民">
+      <data key="d2">领导</data>
+      <data key="d3">2.0</data>
+    </edge>
+    <edge source="国民党" target="根据地">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="国民党" target="解放区">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="国民党" target="苏联">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="国民党" target="中国共产党">
+      <data key="d2">反对</data>
+      <data key="d3">2.0</data>
+    </edge>
+    <edge source="国民党" target="投降主义">
+      <data key="d2">依靠</data>
+      <data key="d3">2.0</data>
+    </edge>
+    <edge source="国民党" target="毛泽东">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="国民党" target="斯大林">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="国民党" target="人民解放军">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="国民党" target="统一战线">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="国民党" target="共产国际">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="中国共产党" target="毛泽东">
+      <data key="d2">依靠</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="中国共产党" target="新民主主义">
+      <data key="d2">属于</data>
+      <data key="d3">2.0</data>
+    </edge>
+    <edge source="中国共产党" target="共产国际">
+      <data key="d2">指导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="中国共产党" target="人民">
+      <data key="d2">指导</data>
+      <data key="d3">3.0</data>
+    </edge>
+    <edge source="中国共产党" target="群众">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="中国共产党" target="人民解放军">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="中国共产党" target="蒋介石">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="中国共产党" target="资产阶级">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="中国共产党" target="北伐战争">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="买办" target="土地革命战争">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="买办" target="小资产阶级">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="武装斗争" target="资产阶级">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="武装斗争" target="统一战线">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="武装斗争" target="小资产阶级">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="武装斗争" target="无产阶级">
+      <data key="d2">依靠</data>
+      <data key="d3">2.0</data>
+    </edge>
+    <edge source="土地革命战争" target="小资产阶级">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="美国" target="苏联">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="美国" target="人民">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="游击战争" target="苏联">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="游击战争" target="根据地">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="投降主义" target="毛泽东">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="投降主义" target="斯大林">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="投降主义" target="人民">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="投降主义" target="共产国际">
+      <data key="d2">领导</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="解放区" target="人民解放军">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="毛泽东" target="新民主主义">
+      <data key="d2">提出</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="毛泽东" target="无产阶级">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="新民主主义" target="人民">
+      <data key="d2">领导</data>
+      <data key="d3">3.0</data>
+    </edge>
+    <edge source="新民主主义" target="共产国际">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="新民主主义" target="根据地">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="马克思主义" target="主观主义">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="马克思主义" target="宗派主义">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="马克思主义" target="党八股">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="马克思主义" target="资产阶级">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="马克思主义" target="无产阶级">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="主观主义" target="宗派主义">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="主观主义" target="党八股">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="蒋介石" target="人民">
+      <data key="d2">领导</data>
+      <data key="d3">2.0</data>
+    </edge>
+    <edge source="蒋介石" target="人民解放军">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="宗派主义" target="党八股">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="资产阶级" target="北伐战争">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="资产阶级" target="无产阶级">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="五四运动" target="党八股">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="五四运动" target="人民">
+      <data key="d2">反对</data>
+      <data key="d3">2.0</data>
+    </edge>
+    <edge source="苏联" target="人民">
+      <data key="d2">反对</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="人民" target="统一战线">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="人民" target="根据地">
+      <data key="d2">反对</data>
+      <data key="d3">2.0</data>
+    </edge>
+    <edge source="人民" target="无产阶级">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="统一战线" target="群众">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+    <edge source="群众" target="根据地">
+      <data key="d2">属于</data>
+      <data key="d3">1.0</data>
+    </edge>
+  </graph>
+</graphml>
